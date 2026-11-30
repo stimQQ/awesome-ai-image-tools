@@ -217,6 +217,7 @@ Whether you're a content creator, designer, or developer, this list helps you fi
 
 | | Tool | Free Tier | API | Description |
 |:---:|------|-----------|-----|-------------|
+| <img src="https://www.google.com/s2/favicons?domain=aibanner.ai&sz=32" width="16"> | [AIBanner](https://www.aibanner.ai/) | ✅ 5 trial credits | ❌ | Generates banner images from prompts and optional reference images, with social banner sizing and cropping tools. |
 | <img src="https://www.google.com/s2/favicons?domain=midjourney.com&sz=32" width="16"> | [Midjourney](https://midjourney.com) | ❌ $10/mo | ❌ | Leading AI image generator. Cinematic, artistic quality. Discord + web. |
 | <img src="https://www.google.com/s2/favicons?domain=openai.com&sz=32" width="16"> | [DALL·E 3 / GPT Image](https://openai.com) | ✅ Via ChatGPT | ✅ | OpenAI's text-to-image with strong prompt understanding. |
 | <img src="https://www.google.com/s2/favicons?domain=bfl.ai&sz=32" width="16"> | [FLUX (Black Forest Labs)](https://bfl.ai) | ✅ Limited | ✅ | Gold standard for photorealism. Pro, Dev, Schnell variants. |
