@@ -372,6 +372,7 @@ Whether you're a content creator, designer, or developer, this list helps you fi
 | <img src="https://www.google.com/s2/favicons?domain=desygner.com&sz=32" width="16"> | [Desygner](https://desygner.com) | ✅ Free | ❌ | Brand templating platform. 25M+ users. Lockable templates. |
 | <img src="https://www.google.com/s2/favicons?domain=snappa.com&sz=32" width="16"> | [Snappa](https://snappa.com) | ✅ Limited | ❌ | Quick graphic design for social media and ads. |
 | <img src="https://www.google.com/s2/favicons?domain=miricanvas.com&sz=32" width="16"> | [MiriCanvas](https://miricanvas.com) | ✅ Free tier | ❌ | Korean-origin online design tool with 530K+ templates and DALL-E 3 integration. |
+| <img src="https://www.google.com/s2/favicons?domain=norcanvas.com&sz=32" width="16"> | [Nor Canvas](https://norcanvas.com/) | ✅ 100 free credits | ❌ | Hosted infinite-canvas workbench for generating, connecting, and recombining AI images, text, and short videos; sign-in is required to generate, and no upstream API key is needed. |
 
 ## AI Presentation & Slide Design
 
