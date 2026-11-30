@@ -346,6 +346,7 @@ Whether you're a content creator, designer, or developer, this list helps you fi
 |:---:|------|-----------|-----|-------------|
 | <img src="https://www.google.com/s2/favicons?domain=adobe.com&sz=32" width="16"> | [Adobe Firefly Sketch](https://adobe.com/products/firefly) | ✅ Limited | ✅ | Rough sketches to refined images with style control. |
 | <img src="https://www.google.com/s2/favicons?domain=canva.com&sz=32" width="16"> | [Canva Sketch to Life](https://canva.com) | ✅ Limited | ❌ | Sketch → describe → generate workflow inside Canva. |
+| <img src="https://www.google.com/s2/favicons?domain=doodletoart.site&sz=32" width="16"> | [Doodle to Art](https://doodletoart.site/en) | ✅ Limited (one original per account) | ❌ | Turn a browser sketch into an illustration in a selected style and download the original without an added watermark. |
 | <img src="https://www.google.com/s2/favicons?domain=fotor.com&sz=32" width="16"> | [Fotor AI Sketch](https://fotor.com/features/ai-sketch) | ✅ Free | ❌ | Sketches to digital art in 14+ styles (anime, watercolor, oil). |
 | <img src="https://www.google.com/s2/favicons?domain=newarc.ai&sz=32" width="16"> | [NewArc.ai](https://newarc.ai) | ✅ Limited | ❌ | Sketches, fashion illustrations, technical drawings to photos. |
 | <img src="https://www.google.com/s2/favicons?domain=autodraw.com&sz=32" width="16"> | [Google AutoDraw](https://autodraw.com) | ✅ Free | ❌ | ML recognizes doodles and suggests professional icon replacements. |
