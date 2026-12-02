@@ -120,6 +120,7 @@ Whether you're a content creator, designer, or developer, this list helps you fi
 | <img src="https://www.google.com/s2/favicons?domain=remini.ai&sz=32" width="16"> | [Remini](https://remini.ai) | ✅ Limited | ✅ | AI face restoration and old photo repair. |
 | <img src="https://www.google.com/s2/favicons?domain=facetuneapp.com&sz=32" width="16"> | [FaceTune](https://facetuneapp.com) | ✅ Limited | ❌ | Selfie editing and portrait retouching app. |
 | <img src="https://www.google.com/s2/favicons?domain=retouch4me.com&sz=32" width="16"> | [Retouch4me](https://retouch4me.com) | ❌ Trial | ❌ | Professional skin retouching plugins for Photoshop. |
+| <img src="https://www.google.com/s2/favicons?domain=humanizephoto.com&sz=32" width="16"> | [HumanizePhoto](https://humanizephoto.com) | ✅ Free tier | ❌ | Refines waxy skin, harsh halos and glossy textures in AI-generated portraits, with a before/after compare and PNG download. |
 | <img src="https://www.google.com/s2/favicons?domain=evoto.ai&sz=32" width="16"> | [Evoto AI](https://evoto.ai) | ✅ Limited | ❌ | Desktop app for automated professional portrait retouching. |
 | <img src="https://www.google.com/s2/favicons?domain=anthropics.com&sz=32" width="16"> | [PortraitPro](https://anthropics.com) | ❌ Trial | ❌ | Portrait enhancement with facial landmark detection. |
 | <img src="https://www.google.com/s2/favicons?domain=youcam.com&sz=32" width="16"> | [YouCam Makeup](https://youcam.com) | ✅ Free | ❌ | Mobile AR face editing with virtual makeup. |
