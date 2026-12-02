@@ -155,6 +155,7 @@ Whether you're a content creator, designer, or developer, this list helps you fi
 
 | | Tool | Free Tier | API | Description |
 |:---:|------|-----------|-----|-------------|
+| <img src="https://www.google.com/s2/favicons?domain=pawmotif.com&sz=32" width="16"> | [PawMotif](https://pawmotif.com/) | ✅ Preview | ❌ | Applies portrait styles to a pet photo. Low-resolution previews are free, and high-resolution digital downloads are paid. |
 | <img src="https://www.google.com/s2/favicons?domain=prisma-ai.com&sz=32" width="16"> | [Prisma](https://prisma-ai.com) | ✅ Limited | ❌ | Mobile app for artistic photo filters and style transfers. |
 | <img src="https://www.google.com/s2/favicons?domain=deepart.io&sz=32" width="16"> | [DeepArt.io](https://deepart.io) | ✅ Limited | ❌ | Turn photos into artwork using neural style transfer. |
 | <img src="https://www.google.com/s2/favicons?domain=goart.fotor.com&sz=32" width="16"> | [GoArt (Fotor)](https://goart.fotor.com) | ✅ Limited | ❌ | 200+ art styles via AI style transfer. |
