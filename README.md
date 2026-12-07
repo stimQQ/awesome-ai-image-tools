@@ -79,6 +79,7 @@ Whether you're a content creator, designer, or developer, this list helps you fi
 | <img src="https://www.google.com/s2/favicons?domain=upscale.media&sz=32" width="16"> | [Upscale.media](https://upscale.media) | ✅ Limited | ✅ | AI image upscaler for 2x-4x enlargement with bulk processing and API. |
 | <img src="https://www.google.com/s2/favicons?domain=aienhancer.ai&sz=32" width="16"> | [AIEnhancer](https://aienhancer.ai) | ✅ Free | ❌ | AI photo enhancer restoring colors, sharpening details, and upscaling to 4K. |
 | <img src="https://www.google.com/s2/favicons?domain=upsampler.com&sz=32" width="16"> | [Upsampler](https://upsampler.com) | ✅ Limited | ✅ | All-in-one AI platform for image upscaling, enhancement, and restoration. |
+| <img src="https://www.google.com/s2/favicons?domain=pictohd.com&sz=32" width="16"> | [PicToHD](https://pictohd.com/) | ✅ Free tier | ❌ | Browser-based 2x and 4x AI image upscaling without uploads, with optional cloud photo restoration. |
 
 ## Text & Watermark Removal
 
