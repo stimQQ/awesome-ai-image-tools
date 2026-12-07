@@ -137,6 +137,7 @@ Whether you're a content creator, designer, or developer, this list helps you fi
 | <img src="https://www.google.com/s2/favicons?domain=deepfaceswap.ai&sz=32" width="16"> | [DeepFaceSwap](https://deepfaceswap.ai) | ✅ Free | ❌ | Online face swapping with no watermarks. Single and multi-face support. |
 | <img src="https://www.google.com/s2/favicons?domain=beart.ai&sz=32" width="16"> | [BeArt AI](https://beart.ai) | ✅ Free | ❌ | Free AI face swap for photos, videos, and GIFs with batch processing. Weekly credits. |
 | <img src="https://www.google.com/s2/favicons?domain=reface.ai&sz=32" width="16"> | [Reface](https://reface.ai) | ✅ Limited | ❌ | AI face swap studio for creating face-swapped videos, GIFs, and AI avatars. |
+| <img src="https://www.google.com/s2/favicons?domain=livefaceswap.pro&sz=32" width="16"> | [LiveFaceSwap Pro](https://livefaceswap.pro) | ❌ Paid | ❌ | Real-time webcam face swap in the browser on cloud GPUs (no local GPU or install), with OBS Virtual Camera output for streams and video calls. |
 
 ## Photo Restoration & Colorization
 
