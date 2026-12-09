@@ -250,7 +250,7 @@ Whether you're a content creator, designer, or developer, this list helps you fi
 | <img src="https://www.google.com/s2/favicons?domain=artguru.ai&sz=32" width="16"> | [Artguru AI](https://artguru.ai) | ✅ 5/day | ❌ | AI art generator with 10+ styles for text-to-image, enhancement, and avatars. |
 | <img src="https://www.google.com/s2/favicons?domain=imagine.art&sz=32" width="16"> | [Imagine.art](https://imagine.art) | ✅ 50 tokens/day | ✅ | AI creative suite for generating images, videos, and voice from text prompts. |
 | <img src="https://www.google.com/s2/favicons?domain=raphael.app&sz=32" width="16"> | [Raphael AI](https://raphael.app) | ✅ Free | ❌ | Free unlimited AI image generator with intelligent multi-model routing. |
-| <img src="https://www.google.com/s2/favicons?domain=stablediffusionweb.com&sz=32" width="16"> | [Stable Diffusion Online](https://stablediffusionweb.com) | ✅ Free | ❌ | Free browser-based interface for generating images with Stable Diffusion XL. |
+| <img src="https://www.google.com/s2/favicons?domain=stablediffusionweb.com&sz=32" width="16"> | [Yeri AI (formerly Stable Diffusion Online)](https://yeri.ai/) | ✅ Free | ❌ | Free browser-based interface for generating images with Stable Diffusion XL. |
 | <img src="https://www.google.com/s2/favicons?domain=craiyon.com&sz=32" width="16"> | [Craiyon](https://craiyon.com) | ✅ Free | ❌ | Free AI image generator (formerly DALL-E Mini) creating 9 images per prompt. |
 
 ## AI Logo & Brand Design
