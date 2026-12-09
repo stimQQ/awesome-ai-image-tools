@@ -57,6 +57,7 @@ Whether you're a content creator, designer, or developer, this list helps you fi
 | <img src="https://www.google.com/s2/favicons?domain=blend.so&sz=32" width="16"> | [Blend](https://blend.so) | ✅ Limited | ❌ | AI background eraser with AI-generated background replacement. |
 | <img src="https://www.google.com/s2/favicons?domain=pixian.ai&sz=32" width="16"> | [Pixian.ai](https://pixian.ai) | ✅ Limited | ✅ | AI background removal up to 25MP. Great for objects, logos, hair/fur. Drop-in remove.bg replacement. |
 | <img src="https://www.google.com/s2/favicons?domain=ezremove.ai&sz=32" width="16"> | [EzRemove](https://ezremove.ai) | ✅ Free | ❌ | Free AI background remover with batch processing. No signup, no watermark. |
+| <img src="https://www.google.com/s2/favicons?domain=phototoolshed.com&sz=32" width="16"> | [Photo Tool Shed AI Background Remover](https://phototoolshed.com/background-remover/) | ✅ Free | ❌ | Removes photo backgrounds on the device with previews, edge touchups, and transparent PNG export. |
 
 ## Image Upscaling & Enhancement
 
