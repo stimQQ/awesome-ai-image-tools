@@ -200,6 +200,7 @@ Whether you're a content creator, designer, or developer, this list helps you fi
 | <img src="https://www.google.com/s2/favicons?domain=skylum.com&sz=32" width="16"> | [Luminar Neo](https://skylum.com/luminar-neo) | ❌ From $99 | ❌ | AI-first editor: GenErase, Relight AI 3D, Skin AI, Noiseless AI. |
 | <img src="https://www.google.com/s2/favicons?domain=canva.com&sz=32" width="16"> | [Canva](https://canva.com) | ✅ Free tier | ❌ | Magic Edit, Magic Erase, Background Remover, text-to-image. |
 | <img src="https://www.google.com/s2/favicons?domain=fotor.com&sz=32" width="16"> | [Fotor](https://fotor.com) | ✅ Free tier | ❌ | All-in-one: AI enhance, BG removal, object removal, style transfer. |
+| <img src="https://www.google.com/s2/favicons?domain=studio.acedata.cloud&sz=32" width="16"> | [Ace Data Cloud Studio](https://studio.acedata.cloud/) | ❌ Trial | ✅ | Drafts menu posters from product photos in a branded browser workspace. |
 | <img src="https://www.google.com/s2/favicons?domain=pixlr.com&sz=32" width="16"> | [Pixlr](https://pixlr.com) | ✅ Free tier | ❌ | Browser editor with AI BG removal, object removal, generative tools. |
 | <img src="https://www.google.com/s2/favicons?domain=dxo.com&sz=32" width="16"> | [DxO PhotoLab](https://dxo.com/dxo-photolab) | ❌ Trial | ❌ | Professional RAW converter with DeepPRIME AI noise reduction. |
 | <img src="https://www.google.com/s2/favicons?domain=aftershoot.com&sz=32" width="16"> | [Aftershoot](https://aftershoot.com) | ❌ $9.99/mo | ❌ | AI culling + editing + retouching for professional photographers. |
