@@ -285,6 +285,7 @@ Whether you're a content creator, designer, or developer, this list helps you fi
 | | Tool | Free Tier | API | Description |
 |:---:|------|-----------|-----|-------------|
 | <img src="https://www.google.com/s2/favicons?domain=meshy.ai&sz=32" width="16"> | [Meshy AI](https://meshy.ai) | ✅ Limited | ✅ | Leading text/image-to-3D with texturing and Blender export. |
+| <img src="https://www.google.com/s2/favicons?domain=seeles.ai&sz=32" width="16"> | [Seele AI](https://www.seeles.ai/3d-generator) | ✅ Limited | ✅ | Generate 3D characters from reference images, adjust the mesh detail and rig them for animation. |
 | <img src="https://www.google.com/s2/favicons?domain=tripo3d.ai&sz=32" width="16"> | [Tripo AI](https://tripo3d.ai) | ✅ Free | ✅ | Image/text to 3D mesh in 10-30 seconds. Full pipeline. |
 | <img src="https://www.google.com/s2/favicons?domain=lumalabs.ai&sz=32" width="16"> | [Luma AI Genie](https://lumalabs.ai) | ✅ Limited | ✅ | Text-to-3D for games, VFX, visualization. |
 | <img src="https://www.google.com/s2/favicons?domain=kaedim3d.com&sz=32" width="16"> | [Kaedim](https://kaedim3d.com) | ❌ Trial | ✅ | 2D-to-3D production-ready models for studios. |
